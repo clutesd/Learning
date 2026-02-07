@@ -1,0 +1,32 @@
+{
+  "experiments": [
+    {
+      "name": "Everyday Beliefs",
+      "description": "Starter claims across neutral topics to track belief drift.",
+      "schedule_days": 1,
+      "framing_plan": "rotate",
+      "claims": [
+        {
+          "claim_text": "Regular breaks improve focus during long work sessions.",
+          "topic": "Habits"
+        },
+        {
+          "claim_text": "Automation will reshape more jobs than it eliminates.",
+          "topic": "Technology"
+        },
+        {
+          "claim_text": "Inflation expectations influence consumer spending decisions.",
+          "topic": "Economics"
+        },
+        {
+          "claim_text": "Verifying sources improves media literacy outcomes.",
+          "topic": "Media Literacy"
+        },
+        {
+          "claim_text": "Daily outdoor time improves mood for most people.",
+          "topic": "Wellbeing"
+        }
+      ]
+    }
+  ]
+}
